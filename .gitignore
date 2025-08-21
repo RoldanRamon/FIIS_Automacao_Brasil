@@ -37,3 +37,11 @@ Thumbs.db
 # Project specific
 resultados_fiis*.csv
 resultados_fiis*.json
+
+.env
+
+*.env
+
+.env.*
+
+!.env.example
